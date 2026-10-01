@@ -1,0 +1,6 @@
+{
+  "name": "Guardian Oracle",
+  "description": "Cyberpunk esoteric sanctuary featuring 3D walkable temple, 93Hz and Solfeggio sacred harmonic synthesizer, interactive sacred geometry matrix patterns, Tarot arcana divination, and AI ember prophecies.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

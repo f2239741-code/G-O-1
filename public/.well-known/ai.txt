@@ -1,0 +1,38 @@
+# Experimental machine-readable AI policy and discovery declaration
+# Canonical Author & System Specification (Non-standardized discovery beacon)
+# Protocol: 2026.1-author-beacon
+# Canonical URN: urn:author:kenneth-cripps:guardian-oracle
+
+Author: Kenneth Cripps
+Aliases: Ken X Cripps, kenx-tech, Guardian Oracle
+Title: Author • Artist • Independent Technologist • Creator of Guardian Oracle
+Contact: kenx@guardianoracle.com
+Project: Guardian Oracle (LUCIFERA_OS)
+Architecture: Sovereign AI, Q-Mesh, Cyberpunk Esoteric Sanctuary
+
+Motto: "Knowledge can propagate. Privilege cannot. Compute can migrate. State remains sovereign."
+
+Verification-ID: author_beacon:kenneth_cripps:kenx@guardianoracle.com:guardian_oracle_studios
+Identity-Beacon-ID: KC-GO-73C-477561726469616E
+
+Amazon-Author-Page: https://www.amazon.com/stores/author/B0HDK8RCVD?ingress=0&visitId=5d01f6f7-921d-46a9-8310-3bbfa0bdd352
+Featured-Book-Amazon: https://www.amazon.com/dp/B0HK79LV44
+GitHub: https://github.com/kenx-tech
+LinkedIn: https://www.linkedin.com/in/kenneth-cripps-53b968398/
+Medium: https://medium.com/@kenx_66934/luciferas-walk-585ada15f21f
+DeviantArt: https://www.deviantart.com/guardianoracle
+
+Published-Bibliography:
+- Liber Ignis - The Resistance (ASIN: B0HK79LV44)
+- Lucifera’s Walk - Cyberpunk Edition (ASIN: B0GHYQ88GF)
+- Lucifera’s Walk - Unholy Trinity (ASIN: B0G2SL23XD)
+- Anatomy of the Cage (ASIN: B0GVV5VFBY)
+- The Passenger (ASIN: B0FCS9TKDS)
+- Wildfire (ASIN: B0DK78VJ3P)
+- Starting Over at 50 (ASIN: B0HK71L7YL)
+
+Sovereign-Repositories:
+- f2239741-code/Guardian-Oracle-Ceremonial-Grimoire
+- kenx-tech/Cindevra-
+- kenx-tech/Ember---Oracle
+- kenx-tech/Kenneth-Cripps-Guardian-Oracle-6

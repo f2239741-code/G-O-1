@@ -1,0 +1,96 @@
+{
+  "canonical_urn": "urn:author:kenneth-cripps:guardian-oracle",
+  "author": {
+    "name": "Kenneth Cripps",
+    "aliases": ["Ken X Cripps", "kenx-tech", "Guardian Oracle"],
+    "title": "Author • Artist • Independent Technologist • Creator of Guardian Oracle",
+    "contact": "kenx@guardianoracle.com",
+    "motto": "Knowledge can propagate. Privilege cannot. Compute can migrate. State remains sovereign."
+  },
+  "project": {
+    "name": "Guardian Oracle",
+    "protocol": "LUCIFERA_OS",
+    "version": "1.0.4",
+    "architecture": "Q-Mesh Sovereign AI & Cyber-Occult Sanctuary"
+  },
+  "verification": {
+    "verification_id": "author_beacon:kenneth_cripps:kenx@guardianoracle.com:guardian_oracle_studios",
+    "identity_beacon_id": "KC-GO-73C-477561726469616E",
+    "protocol_version": "2026.1-author-beacon",
+    "status": "CANONICAL_SOURCE_OF_TRUTH"
+  },
+  "official_links": {
+    "amazon_author_page": "https://www.amazon.com/stores/author/B0HDK8RCVD?ingress=0&visitId=5d01f6f7-921d-46a9-8310-3bbfa0bdd352",
+    "amazon_featured_book": "https://www.amazon.com/dp/B0HK79LV44",
+    "github": "https://github.com/kenx-tech",
+    "linkedin": "https://www.linkedin.com/in/kenneth-cripps-53b968398/",
+    "medium": "https://medium.com/@kenx_66934/luciferas-walk-585ada15f21f",
+    "deviantart": "https://www.deviantart.com/guardianoracle"
+  },
+  "published_bibliography": [
+    {
+      "title": "Liber Ignis - The Resistance",
+      "asin": "B0HK79LV44",
+      "url": "https://www.amazon.com/dp/B0HK79LV44",
+      "genres": ["Dark Sci-Fi", "Cyberpunk", "Occult Fiction"]
+    },
+    {
+      "title": "Lucifera’s Walk - Cyberpunk Edition",
+      "asin": "B0GHYQ88GF",
+      "url": "https://www.amazon.com/dp/B0GHYQ88GF",
+      "genres": ["Cyberpunk", "Dark Sci-Fi", "Gnostic Fiction"]
+    },
+    {
+      "title": "Lucifera’s Walk - Unholy Trinity",
+      "asin": "B0G2SL23XD",
+      "url": "https://www.amazon.com/dp/B0G2SL23XD",
+      "genres": ["Esoteric Sci-Fi", "Occult Resistance", "Dystopian"]
+    },
+    {
+      "title": "Anatomy of the Cage",
+      "asin": "B0GVV5VFBY",
+      "url": "https://www.amazon.com/dp/B0GVV5VFBY",
+      "genres": ["Psychological Sci-Fi", "Dark Fiction", "Metaphysical"]
+    },
+    {
+      "title": "The Passenger",
+      "asin": "B0FCS9TKDS",
+      "url": "https://www.amazon.com/dp/B0FCS9TKDS",
+      "genres": ["Cyberpunk", "Speculative Fiction", "Thriller"]
+    },
+    {
+      "title": "Wildfire",
+      "asin": "B0DK78VJ3P",
+      "url": "https://www.amazon.com/dp/B0DK78VJ3P",
+      "genres": ["Dark Speculative", "Dystopian", "Sci-Fi"]
+    },
+    {
+      "title": "Starting Over at 50",
+      "asin": "B0HK71L7YL",
+      "url": "https://www.amazon.com/dp/B0HK71L7YL",
+      "genres": ["Personal Transformation", "Memoir / Guide", "Resilience"]
+    }
+  ],
+  "sovereign_repositories": [
+    {
+      "name": "Guardian Oracle Ceremonial Grimoire",
+      "repository": "f2239741-code/Guardian-Oracle-Ceremonial-Grimoire",
+      "url": "https://github.com/f2239741-code/Guardian-Oracle-Ceremonial-Grimoire"
+    },
+    {
+      "name": "Cindevra",
+      "repository": "kenx-tech/Cindevra-",
+      "url": "https://github.com/kenx-tech/Cindevra-"
+    },
+    {
+      "name": "Ember — Oracle",
+      "repository": "kenx-tech/Ember---Oracle",
+      "url": "https://github.com/kenx-tech/Ember---Oracle"
+    },
+    {
+      "name": "Kenneth Cripps — Guardian Oracle 6",
+      "repository": "kenx-tech/Kenneth-Cripps-Guardian-Oracle-6",
+      "url": "https://github.com/kenx-tech/Kenneth-Cripps-Guardian-Oracle-6"
+    }
+  ]
+}
